@@ -1,0 +1,224 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+/* Body */
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f4f7fc;
+    color:#333;
+    line-height:1.7;
+    padding-top:90px; /* Space for fixed navbar */
+}
+
+/* ==========================
+   NAVIGATION BAR
+========================== */
+
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    background:#beb1b1;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 60px;
+    box-shadow:0 3px 10px rgba(0, 0, 0, 0.2);
+    z-index:1000;
+}
+
+.logo{
+    color:#0077cc;
+    font-size:26px;
+    font-weight:700;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    align-items:center;
+    gap:18px;
+}
+
+.nav-links li{
+    list-style:none;
+}
+
+.nav-links a{
+    color:black(255, 255, 255);
+    text-decoration:none;
+    font-weight:500;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#0077cc;
+}
+
+/* Download Button */
+
+.download-btn{
+    background:#28a745;
+    padding:10px 16px;
+    border-radius:6px;
+}
+
+.download-btn:hover{
+    background:#1f8b38;
+    color:black !important;
+}
+
+/* Hire Button */
+
+.hire-btn{
+    background:#ff5722;
+    padding:10px 16px;
+    border-radius:6px;
+}
+
+.hire-btn:hover{
+    background:#d84315;
+    color:black !important;
+}
+
+/* ==========================
+   RESUME CONTAINER
+========================== */
+
+.resume{
+    max-width:900px;
+    margin:40px auto;
+    background:#fff;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
+}
+
+/* Header */
+
+header{
+    text-align:center;
+    border-bottom:3px solid #0077cc;
+    padding-bottom:20px;
+    margin-bottom:30px;
+}
+
+header h1{
+    color:#0077cc;
+    font-size:2.7rem;
+}
+
+header p{
+    color:#0077cc;
+    margin-top:10px;
+}
+
+/* Profile Picture */
+
+.profile-pic{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #0077cc;
+    box-shadow:0 6px 15px rgba(0,0,0,.2);
+    margin-bottom:20px;
+    transition:.3s;
+}
+
+.profile-pic:hover{
+    transform:scale(1.05);
+}
+
+/* Sections */
+
+section{
+    margin-bottom:35px;
+}
+
+section h2{
+    color:#0077cc;
+    border-left:5px solid #0077cc;
+    padding-left:12px;
+    margin-bottom:15px;
+}
+
+/* Paragraph */
+
+p{
+    margin-bottom:10px;
+}
+
+/* Lists */
+
+ul{
+    list-style:none;
+}
+
+ul li{
+    background:#eef5ff;
+    padding:12px;
+    margin-bottom:10px;
+    border-left:5px solid #0077cc;
+    border-radius:6px;
+    transition:.3s;
+}
+
+ul li:hover{
+    background:#dcecff;
+    transform:translateX(8px);
+}
+
+/* Links */
+
+a{
+    text-decoration:none;
+}
+
+/* Footer */
+
+footer{
+    text-align:center;
+    color:#0077cc;
+    margin-top:30px;
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+    .navbar{
+        flex-direction:column;
+        padding:15px;
+    }
+
+    .nav-links{
+        flex-wrap:wrap;
+        justify-content:center;
+        margin-top:15px;
+        gap:10px;
+    }
+
+    .resume{
+        margin:20px;
+        padding:25px;
+    }
+
+    header h1{
+        font-size:2rem;
+    }
+
+    .profile-pic{
+        width:150px;
+        height:150px;
+    }
+}
